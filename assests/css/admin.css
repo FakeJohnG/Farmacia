@@ -222,3 +222,19 @@ button.link-peligro { color: var(--c-peligro); }
     .tarjetas { grid-template-columns: repeat(6, 1fr); }
     .tarjeta-valor { font-size: 1.3rem; white-space: nowrap; }
 }
+
+/* ---------- Avisos (RF-11) ---------- */
+.campo input[type="date"] {
+    width: 100%; padding: .55rem .65rem; font: inherit; color: var(--c-texto);
+    background: var(--c-fondo); border: 1px solid var(--c-borde); border-radius: 6px;
+}
+.ayuda-pagina { color: var(--c-texto-suave); margin: -.4rem 0 1rem; font-size: .9rem; }
+.pestanas { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
+.pestanas a {
+    padding: .4rem .85rem; border: 1px solid var(--c-borde); border-radius: 999px;
+    background: var(--c-fondo); color: var(--c-texto); text-decoration: none; font-size: .88rem;
+}
+.pestanas a.activo { background: var(--c-acento); border-color: var(--c-acento); color: #fff; font-weight: 600; }
+.insignia-programado { background: #e6effa; color: var(--c-acento); }
+.insignia-vencido { background: var(--c-fondo-alt); color: var(--c-texto-suave); }
+.sin-salto { white-space: nowrap; }

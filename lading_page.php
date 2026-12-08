@@ -45,7 +45,7 @@ $autenticado = !empty($_SESSION['autenticado']);
             </div>
         </section>
 
-        <!-- Aquí se mostrarán los avisos y promociones publicados por el administrador (RF11) -->
+        <?php include __DIR__ . "/include/avisos_publicos.php"; // Avisos vigentes (RF-11) ?>
 
         <section class="ventajas" aria-label="Qué puedes hacer en MediPTY">
             <article class="ventaja">

@@ -1,0 +1,56 @@
+/* Avisos y promociones en la página de inicio (RF-11). Mobile-first. */
+.avisos {
+    margin: 24px 0;
+}
+
+.avisos-encabezado {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+}
+
+.avisos-lista {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+}
+
+.aviso {
+    display: flex;
+    flex-direction: column;
+    background: var(--color-superficie, #fff);
+    border: 1px solid var(--color-borde, #c9d6e2);
+    border-left: 5px solid var(--color-primario, #0b3b60);
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.aviso-imagen {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.aviso-cuerpo {
+    padding: 16px;
+}
+
+.aviso-cuerpo h3 {
+    margin: 0 0 8px;
+    font-size: 1.1rem;
+}
+
+.aviso-cuerpo p {
+    margin: 0 0 8px;
+    line-height: 1.5;
+}
+
+.aviso-vigencia {
+    font-size: .85rem;
+    color: var(--color-texto-suave, #5b6b7a);
+}
+
+@media (min-width: 700px) {
+    .avisos-lista {
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+}
