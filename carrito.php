@@ -7,7 +7,7 @@ if (!isset($_SESSION['autenticado']) || $_SESSION['autenticado'] !== true) {
     exit();
 }
 if (($_SESSION['rol'] ?? '') === 'Admin') {
-    header("Location: admin/home.php");
+    header("Location: admin/panel.php");
     exit();
 }
 

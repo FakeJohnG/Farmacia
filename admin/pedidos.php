@@ -5,6 +5,18 @@ require_once __DIR__ . '/_bootstrap.php';
 
 $estadosValidos = ['Pendiente', 'Preparando', 'Despachado', 'Entregado'];
 
+if (!function_exists('flash_poner')) {
+    function flash_poner(string $tipo, string $mensaje): void {
+        if (session_status() !== PHP_SESSION_ACTIVE) {
+            session_start();
+        }
+        $_SESSION['flash'] = [
+            'tipo' => $tipo,
+            'mensaje' => $mensaje,
+        ];
+    }
+}
+
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     csrf_verificar();
     $idPedido = (int) ($_POST['id_pedido'] ?? 0);

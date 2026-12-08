@@ -1,0 +1,84 @@
+.contenedor {
+    max-width: 1100px;
+    margin: 32px auto;
+    padding: 0 20px;
+    min-height: 60vh;
+}
+
+.contenedor h2 {
+    margin-bottom: 20px;
+    font-size: 1.75rem;
+    color: #0b3954;
+}
+
+.contenido-pedidos {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+    overflow-x: auto;
+}
+
+.tabla-pedidos {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.95rem;
+}
+
+.tabla-pedidos thead {
+    background-color: #0b3954;
+    color: #ffffff;
+}
+
+.tabla-pedidos th,
+.tabla-pedidos td {
+    padding: 12px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.tabla-pedidos th {
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.tabla-pedidos tbody tr:hover {
+    background-color: #f4f8fb;
+}
+
+.tabla-pedidos tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.contenido-pedidos p {
+    margin: 0;
+    color: #4b5563;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 16px;
+    border: 1px solid var(--color-primario);
+    border-radius: 4px;
+    color: var(--color-primario);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    .contenedor {
+        margin: 20px auto;
+        padding: 0 12px;
+    }
+
+    .contenido-pedidos {
+        padding: 12px;
+    }
+
+    .tabla-pedidos th,
+    .tabla-pedidos td {
+        padding: 10px;
+        font-size: 0.88rem;
+    }
+}
