@@ -1,6 +1,6 @@
 <?php
 session_start();
-if (!isset($_SESSION['autenticado']) || $_SESSION['autenticado'] !== true) {
+if (!isset($_SESSION['autenticado']) || $_SESSION['autenticado'] !== true || $_SESSION['rol'] !== 'admin') {
     header("Location: ../index.php");
     exit();
 }

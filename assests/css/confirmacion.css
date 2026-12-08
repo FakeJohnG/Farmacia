@@ -1,0 +1,93 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.confirmacion-wrapper {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.confirmacion-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 45px 35px;
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+}
+
+.icono-check {
+    width: 64px;
+    height: 64px;
+    margin: 0 auto 20px;
+    background-color: #e6f4ed;
+    color: #0b8a4e;
+    border: 2px solid #0b8a4e;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.titulo-confirmacion {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #0b2e4d;
+    margin-bottom: 12px;
+}
+
+.mensaje-confirmacion {
+    font-size: 0.95rem;
+    color: #4a5568;
+    line-height: 1.5;
+    margin-bottom: 24px;
+}
+
+.orden-info {
+    background-color: #ffffff;
+    border: 1px dashed #cbd5e1;
+    border-radius: 4px;
+    padding: 12px;
+    margin-bottom: 28px;
+    font-size: 0.9rem;
+    color: #2d3748;
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+}
+
+.orden-info strong {
+    color: #0b2e4d;
+}
+
+.btn-volver {
+    display: inline-block;
+    width: 100%;
+    padding: 13px 20px;
+    background-color: #0b8a4e;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.92rem;
+    font-weight: 700;
+    border-radius: 3px;
+    letter-spacing: 0.4px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-volver:hover {
+    background-color: #086e3e;
+}

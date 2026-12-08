@@ -1,0 +1,291 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.carrito-wrapper {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.carrito-grid {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 35px;
+    align-items: start;
+}
+
+.titulo-seccion {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #0b2e4d;
+    letter-spacing: 0.4px;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+}
+
+/* --- Tabla de Productos --- */
+.tabla-carrito {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.tabla-carrito thead {
+    background-color: #f4f6f9;
+    border-bottom: 1px solid #e0e4e8;
+}
+
+.tabla-carrito th {
+    padding: 12px 10px;
+    text-align: left;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.tabla-carrito td {
+    padding: 16px 10px;
+    border-bottom: 1px solid #ebeff3;
+    color: #444444;
+}
+
+.texto-centro {
+    text-align: center !important;
+}
+
+.texto-derecha {
+    text-align: right;
+}
+
+.texto-negrita {
+    font-weight: 700;
+    color: #111111;
+}
+
+.control-cantidad {
+    white-space: nowrap;
+}
+
+.btn-qty {
+    background: none;
+    border: none;
+    font-weight: 700;
+    color: #222222;
+    cursor: pointer;
+    font-size: 0.85rem;
+    padding: 2px 4px;
+}
+
+.btn-qty:hover {
+    color: #0b2e4d;
+}
+
+.qty-valor {
+    margin: 0 6px;
+    font-weight: 600;
+}
+
+.btn-eliminar {
+    background: none;
+    border: none;
+    color: #e53935;
+    font-size: 0.82rem;
+    cursor: pointer;
+}
+
+.btn-eliminar:hover {
+    text-decoration: underline;
+}
+
+/* --- Tarjeta de Resumen --- */
+.resumen-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 4px;
+    padding: 22px;
+}
+
+.resumen-detalles {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: #4a5568;
+}
+
+.fila-detalle {
+    display: flex;
+    justify-content: space-between;
+    max-width: 240px;
+}
+
+.divisor {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 16px 0;
+}
+
+.fila-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 260px;
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #111111;
+}
+
+/* --- Formulario Checkout --- */
+.grupo-opcion {
+    margin-bottom: 16px;
+}
+
+.label-opcion {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 8px;
+}
+
+.radios-inline {
+    display: flex;
+    gap: 14px;
+    font-size: 0.82rem;
+    color: #333333;
+}
+
+.radios-inline label {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+}
+
+.select-pago {
+    width: 100%;
+    padding: 8px 10px;
+    font-size: 0.85rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 3px;
+    background-color: #ffffff;
+    color: #333333;
+}
+
+.btn-confirmar {
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px;
+    background-color: #0b8a4e;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-confirmar:hover {
+    background-color: #086e3e;
+}
+
+/* Mensajes de éxito o error */
+.aviso {
+    margin: 0 0 16px;
+    padding: 10px 12px;
+    border: 1px solid;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+.aviso-ok {
+    background: #e8f5ee;
+    border-color: #a8d5bb;
+    color: #1d5e3a;
+}
+
+.aviso-error {
+    background: #fdecec;
+    border-color: #f1b5b5;
+    color: #9b1c1c;
+}
+
+html[data-tema="oscuro"] .aviso-ok {
+    background: #12301f;
+    border-color: #2c6b47;
+    color: #a6e0bf;
+}
+
+html[data-tema="oscuro"] .aviso-error {
+    background: #3a1a1a;
+    border-color: #7a3030;
+    color: #f1b5b5;
+}
+
+/* Los botones [ - ] [ + ] y [Eliminar] ahora están dentro de formularios */
+.form-inline {
+    display: inline;
+    margin: 0;
+}
+
+.btn-qty:disabled,
+.btn-confirmar:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+/* Producto sin stock suficiente */
+.texto-problema {
+    display: block;
+    margin-top: 4px;
+    font-size: 0.8rem;
+    color: #c62828;
+}
+
+html[data-tema="oscuro"] .texto-problema {
+    color: #ff8a80;
+}
+
+/* Campo de dirección de entrega */
+.input-direccion {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px 10px;
+    border: 1px solid #c9d6e2;
+    border-radius: 4px;
+    font: inherit;
+}
+
+/* Carrito vacío */
+.carrito-vacio {
+    padding: 48px 16px;
+    text-align: center;
+}
+
+.btn-ir-catalogo {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 12px 24px;
+    background: #0b3b60;
+    border-radius: 4px;
+    color: #ffffff;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+/* --- Responsive para móviles --- */
+@media (max-width: 820px) {
+    .carrito-grid {
+        grid-template-columns: 1fr;
+    }
+}
