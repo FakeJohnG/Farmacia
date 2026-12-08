@@ -5,17 +5,6 @@ require_once __DIR__ . '/_bootstrap.php';
 
 $estadosValidos = ['Pendiente', 'Preparando', 'Despachado', 'Entregado'];
 
-if (!function_exists('flash_poner')) {
-    function flash_poner(string $tipo, string $mensaje): void {
-        if (session_status() !== PHP_SESSION_ACTIVE) {
-            session_start();
-        }
-        $_SESSION['flash'] = [
-            'tipo' => $tipo,
-            'mensaje' => $mensaje,
-        ];
-    }
-}
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     csrf_verificar();
@@ -28,9 +17,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             ':estado' => $nuevoEstado,
             ':id'     => $idPedido,
         ]);
-        flash_poner('ok', "Pedido #{$idPedido} actualizado a \"{$nuevoEstado}\".");
+        flash('ok', "Pedido #{$idPedido} actualizado a \"{$nuevoEstado}\".");
     } else {
-        flash_poner('error', 'Datos de estado no válidos.');
+        flash('error', 'Datos de estado no válidos.');
     }
 
     header('Location: pedidos.php');

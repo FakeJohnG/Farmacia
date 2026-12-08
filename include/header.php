@@ -60,7 +60,7 @@ $paginaActual = htmlspecialchars($_SERVER['REQUEST_URI'] ?? '', ENT_QUOTES, 'UTF
                         <span class="saludo">Hola, <?= $nombreUsuario ?></span>
 
                         <?php if ($rol === 'Admin'): ?>
-                            <a href="<?= BASE_URL ?>/admin/home.php">Panel Admin</a>
+                            <a href="<?= BASE_URL ?>/admin/panel.php">Panel Admin</a>
                         <?php else: ?>
                             <a href="<?= BASE_URL ?>/perfil.php">Mi perfil</a>
                             <a href="<?= BASE_URL ?>/pedidos_usuario.php">Mis pedidos</a>
