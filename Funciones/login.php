@@ -50,7 +50,7 @@ if ($usuario && password_verify($password, $usuario['password_hash'])) {
     $_SESSION['autenticado'] = true;
 
     if ($usuario['rol'] === 'Admin') {
-        header("Location: ../admin/home.php");
+        header("Location: ../admin/panel.php");
     } else {
         header("Location: ../catalogo.php");
     }

@@ -26,7 +26,8 @@ $paginaActual = htmlspecialchars($_SERVER['REQUEST_URI'] ?? '', ENT_QUOTES, 'UTF
     <div class="header-contenido">
 
         <a class="logo" href="<?= BASE_URL ?>/lading_page.php">MediPTY Farmacia</a>
-
+        <?php if ($autenticado && ($rol ?? '') !== 'Admin'): ?>
+            <a class="logo" href="<?= BASE_URL ?>/catalogo.php">Catálogo</a>
         <!-- Buscador: todavía sin funcionalidad. Cuando el catálogo exista,
              quitar el onsubmit y agregar action="catalogo.php" method="get" -->
         <form class="buscador" role="search" onsubmit="return false;">
@@ -34,6 +35,7 @@ $paginaActual = htmlspecialchars($_SERVER['REQUEST_URI'] ?? '', ENT_QUOTES, 'UTF
                    placeholder="Buscar medicamento..."
                    aria-label="Buscar medicamento">
         </form>
+        <?php endif; ?>
 
         <nav class="nav-header" aria-label="Navegación principal">
 

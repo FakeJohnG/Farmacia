@@ -90,7 +90,7 @@ Projecto_final_web/
 ├── index.php                     Inicio de sesión
 ├── home.php                      Página de inicio
 ├── perfil.php                    Perfil del usuario
-├── admin/                        Páginas del administrador
+├── admin/                        Modulo del administrador
 ├── Funciones/                    Lógica: conexión, login, logout, tema
 ├── include/                      Encabezado y pie de página compartidos
 └── assests/css/                  Hojas de estilo
