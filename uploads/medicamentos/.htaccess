@@ -1,0 +1,6 @@
+# Carpeta de imágenes subidas desde el panel admin.
+# Impide ejecutar scripts aunque alguien lograra subir uno, y oculta el listado.
+Options -Indexes
+<FilesMatch "\.(php|phtml|php\d|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>

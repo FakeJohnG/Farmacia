@@ -181,7 +181,7 @@ class InventarioController
         }
 
         $nombre  = 'med_' . bin2hex(random_bytes(8)) . '.' . self::TIPOS_IMAGEN[$mime];
-        $destino = __DIR__ . '/../uploads/medicamentos/' . $nombre;
+        $destino = __DIR__ . '/../../uploads/medicamentos/' . $nombre;
         if (!move_uploaded_file($archivo['tmp_name'], $destino)) {
             return [null, 'No se pudo guardar la imagen en el servidor.'];
         }

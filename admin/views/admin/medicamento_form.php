@@ -91,8 +91,8 @@ $imgActual = ruta_imagen($valores['imagen_url'] ?? null);
                 <div>
                     <input type="file" id="imagen" name="imagen" accept="image/jpeg,image/png,image/webp" <?= $inv('imagen') ?>>
                     <?= $err('imagen') ?>
-                    <small class="ayuda">JPG, PNG o WEBP, máximo 2 MB. Si subes un archivo, reemplaza la URL.</small>
-                    <label for="imagen_url" class="sub-label">…o pega una URL de imagen</label>
+                    <small class="ayuda">JPG, PNG o WEBP, máximo 2 MB.</small>
+                    <label for="imagen_url" class="sub-label">…o pega una URL de imagen.</label>
                     <input type="text" id="imagen_url" name="imagen_url" maxlength="255"
                            value="<?= $val('imagen_url') ?>" placeholder="https://…" <?= $inv('imagen_url') ?>>
                     <?= $err('imagen_url') ?>
